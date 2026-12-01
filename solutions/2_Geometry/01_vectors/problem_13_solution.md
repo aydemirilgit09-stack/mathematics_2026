@@ -1,19 +1,51 @@
-## Question
+# Exercise 13: Do Four Points Lie in One Plane?
 
-For $A=(0,0,0)$, $B=(1,2,0)$, $C=(0,1,1)$, and $D=(2,5,1)$, use a cross product and scalar triple-product check to decide whether the four points are coplanar.
+## Question
+### Given
+The points $A=(0,0,0)$, $B=(1,2,0)$, $C=(0,1,1)$, and $D=(2,5,1)$ in $\mathbb{R}^3$.
+
+### Find
+1. Construct $\overrightarrow{AB}$ and $\overrightarrow{AC}$.
+2. Find $n = \overrightarrow{AB} \times \overrightarrow{AC}$.
+3. Construct $\overrightarrow{AD}$ and check whether $\overrightarrow{AD} \cdot n = 0$.
+4. Decide whether $D$ lies in the plane determined by $A, B, C$, and justify the criterion.
 
 ## Solution
 
-The in-plane candidates are
+We are given $A=(0,0,0)$, $B=(1,2,0)$, $C=(0,1,1)$, and $D=(2,5,1)$.
 
-$$\overrightarrow{AB}=(1,2,0),\qquad \overrightarrow{AC}=(0,1,1).$$
+### 1. Vectors $\overrightarrow{AB}$ and $\overrightarrow{AC}$
 
-Their cross product is
+Since $A=(0,0,0)$:
+$$
+\overrightarrow{AB} = B - A = (1, 2, 0), \qquad \overrightarrow{AC} = C - A = (0, 1, 1)
+$$
 
-$$n=\overrightarrow{AB}\times\overrightarrow{AC}=(2,-1,1).$$
+### 2. Normal Vector $n = \overrightarrow{AB} \times \overrightarrow{AC}$
 
-Also $\overrightarrow{AD}=(2,5,1)$. I compute
+$$
+n = \det \begin{pmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \\ 1 & 2 & 0 \\ 0 & 1 & 1 \end{pmatrix} = \big((2)(1) - (0)(1)\big)\mathbf{i} - \big((1)(1) - (0)(0)\big)\mathbf{j} + \big((1)(1) - (2)(0)\big)\mathbf{k} = (2, -1, 1)
+$$
 
-$$\overrightarrow{AD}\cdot n=2\cdot2+5(-1)+1\cdot1=4-5+1=0.$$
+### 3. Vector $\overrightarrow{AD}$ and Coplanarity Check $\overrightarrow{AD} \cdot n$
 
-Since this value is zero, $\overrightarrow{AD}$ is perpendicular to the normal, so $D$ lies in the plane through $A,B,C$. The criterion is that a displacement within the plane must have zero dot product with its normal.
+Construct $\overrightarrow{AD}$:
+$$
+\overrightarrow{AD} = D - A = (2, 5, 1)
+$$
+
+Compute the scalar triple product $\overrightarrow{AD} \cdot n$:
+$$
+\overrightarrow{AD} \cdot n = (2)(2) + (5)(-1) + (1)(1) = 4 - 5 + 1 = 0
+$$
+
+### 4. Conclusion and Geometric Criterion
+
+- **Decision:** Yes, $D$ **lies in the plane** determined by $A, B, C$.
+- **Justification:** Because $n = \overrightarrow{AB} \times \overrightarrow{AC} \neq (0,0,0)$ is perpendicular to the plane through $A, B, C$, a point $D$ lies in that same plane if and only if the displacement vector $\overrightarrow{AD}$ from $A$ to $D$ is orthogonal to the plane's normal vector $n$, i.e., $\overrightarrow{AD} \cdot n = 0$.
+
+### Final Result
+
+$$
+\overrightarrow{AB} = (1,2,0), \quad \overrightarrow{AC} = (0,1,1), \quad n = (2,-1,1), \quad \overrightarrow{AD} \cdot n = 0 \implies A, B, C, D \text{ are coplanar}
+$$
