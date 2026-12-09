@@ -8,7 +8,7 @@ x^2+y^2=z^2 \qquad \text{and} \qquad x^2+y^2=4.
 $$
 
 ### Find
-For each surface, describe the cross-sections $z=c$, $x=0$, and $y=0$, describe its shape, and explain why the radius of the horizontal cross-section depends on $z$ in the first case but is constant in the second.
+For each surface, describe the cross-sections $z=c$, $x=0$, and $y=0$, make a sketch, and explain why the radius of the cross-section depends on $z$ in the first case but is constant in the second.
 
 ## Solution
 
@@ -28,10 +28,23 @@ For each surface, describe the cross-sections $z=c$, $x=0$, and $y=0$, describe 
 - **Cross-section $y = 0$ (in the $xz$-plane):** $x^2 = 4 \implies x = \pm 2$ — **two parallel vertical lines** in the $xz$-plane.
 - **Shape:** An infinite vertical circular cylinder of radius $2$ centered along the $z$-axis.
 
-### 3. Why the Radius Depends on $z$ in the Cone vs. Constant in the Cylinder
+### 3. Sketches and Comparison of Cross-Section Radii
+
+> Sketch — Double Cone ($x^2+y^2=z^2$) vs. Cylinder ($x^2+y^2=4$):
+> ```
+>         Double Cone (r = |z|)          Circular Cylinder (r = 2)
+>                  z                                 z
+>            .-----^-----.                     .-----^-----.
+>             \    |    /                      |     |     |
+>              \   |   /                       |     |     |
+>   ------------+--O--+--------- y      -------+-----+-----+---- y
+>              /   |   \                 (-2)  |     |     |  (2)
+>             /    |    \                      |     |     |
+>            '-----v-----'                     '-----v-----'
+> ```
 
 - In $x^2 + y^2 = z^2$, the variable $z$ appears explicitly on the right-hand side, coupling the radial distance $\sqrt{x^2 + y^2} = |z|$ linearly to the height $|z|$.
-- In $x^2 + y^2 = 4$, the variable $z$ does not appear in the equation at all (it is free), so every horizontal slice at any height $z = c$ imposes the exact same condition $x^2 + y^2 = 4$ of radius $2$.
+- In $x^2 + y^2 = 4$, the variable $z$ does not appear in the equation at all (it is free), so every horizontal slice at any height $z = c$ imposes the exact same condition $x^2 + y^2 = 4$ of constant radius $2$.
 
 ### Final Result
 

@@ -8,7 +8,7 @@ y^2=12x.
 $$
 
 ### Find
-Identify the vertex, axis of symmetry, and opening direction. Find the points on the parabola for $x=3$ and describe its shape.
+Identify the vertex, axis of symmetry, and opening direction. Find points on the parabola for $x=3$ and use them to make a sketch.
 
 ## Solution
 
@@ -33,9 +33,22 @@ $$
 P_1 = (3, 6), \qquad P_2 = (3, -6)
 $$
 
-### 3. Geometric Shape Description
+### 3. Sketch
 
 The curve is an open U-shaped parabola starting at the vertex $(0, 0)$, symmetric across the $x$-axis, and opening rightward through $(3, 6)$ and $(3, -6)$ with focus at $(3, 0)$ and directrix $x = -3$.
+
+> Sketch — Parabola $y^2 = 12x$ (vertex $(0,0)$, passing through $(3, \pm 6)$):
+> ```
+>          y
+>        6 +            .-' (3,6)
+>          |         .-'
+>          |      .-'
+>   -------+----.'------------x
+>       (0,0) .'    (3,0)
+>          |  `-.
+>          |     `-.
+>       -6 +        `-. (3,-6)
+> ```
 
 ### Final Result
 

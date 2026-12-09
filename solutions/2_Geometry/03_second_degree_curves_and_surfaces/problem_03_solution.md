@@ -8,7 +8,7 @@ $$
 $$
 
 ### Find
-The semiaxis lengths, the intercepts with the coordinate axes, a description of the shape, and an explanation of along which axis the ellipse is more stretched and how this is visible in the equation.
+The semiaxis lengths, the intercepts with the coordinate axes, make a sketch, and explain along which axis the ellipse is more stretched and how this is visible in the equation.
 
 ## Solution
 
@@ -32,10 +32,23 @@ $$
 \frac{y^2}{9} = 1 \implies y = \pm 3 \implies (0, 3) \text{ and } (0, -3)
 $$
 
-### 3. Direction of Stretching and Shape
+### 3. Direction of Stretching and Sketch
 
 - The ellipse is **more stretched along the $x$-axis** because the denominator under $x^2$ is larger than the denominator under $y^2$ ($25 > 9$, so $a = 5 > b = 3$).
 - Geometrically, it is a smooth closed oval centered at $(0, 0)$, symmetric about both coordinate axes, extending from $-5$ to $5$ horizontally and from $-3$ to $3$ vertically.
+
+> Sketch — Ellipse $\frac{x^2}{25} + \frac{y^2}{9} = 1$ ($a = 5$, $b = 3$):
+> ```
+>          y
+>          |      _.-----._
+>      (0,3)    .'         `.
+>          |   /             \
+>   -------+--+---------------+--x
+>       (-5,0)|     (0,0)     |(5,0)
+>          |   \             /
+>     (0,-3)    `._       _.'
+>          |       `-----'
+> ```
 
 ### Final Result
 
