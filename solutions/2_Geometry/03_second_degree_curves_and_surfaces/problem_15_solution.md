@@ -37,17 +37,16 @@ $$
   - Semiaxes: $a = \sqrt{9} = 3$ (horizontal, along $x$) and $b = \sqrt{4} = 2$ (vertical, along $y$)
   - Vertices: $(1 \pm 3, -2) = (4, -2)$ and $(-2, -2)$; co-vertices: $(1, -2 \pm 2) = (1, 0)$ and $(1, -4)$
   - Foci: $c = \sqrt{9 - 4} = \sqrt{5} \implies (1 \pm \sqrt{5}, -2)$
+- **Sketch:** The $x$-axis ($y = 0$) is tangent to the top vertex $(1, 0)$ of the ellipse, while the center $(1, -2)$, horizontal vertices $(-2, -2)$ and $(4, -2)$, and bottom vertex $(1, -4)$ lie below the $x$-axis:
 
-> Sketch — Shifted Ellipse $\frac{(x-1)^2}{9} + \frac{(y+2)^2}{4} = 1$ (center $(1,-2)$, $a=3$, $b=2$):
-> ```
->          y
->     -2   |   1(1,0)   4
->   ---+---+---+--------+---x
->      |   |  .' `.     |
->      |  (-2,-2) (1,-2)(4,-2)
->      |      `._.'     |
->          |   (1,-4)
-> ```
+              y
+              |
+    ----------+---(1,0)--------------- x  (y = 0, tangent at top vertex)
+              |  .'   `.
+       (-2,-2)  (1,-2)  (4,-2)
+              |  `.   .'
+              |   (1,-4)
+              |
 
 ### 2. Second Equation: $4x^2 + y^2 = z^2$
 
@@ -58,22 +57,19 @@ First examine its coordinate cross-sections:
     $$
     \frac{x^2}{(c/2)^2} + \frac{y^2}{c^2} = 1
     $$
-    This is an **ellipse** centered at $(0, 0, c)$ whose semiaxes grow linearly with $|c|$: $a(c) = \frac{|c|}{2}$ along the $x$-axis and $b(c) = |c|$ along the $y$-axis (twice as wide in $y$ as in $x$).
+    This is an **ellipse** centered at $(0, 0, c)$ whose semiaxes grow linearly with $|c|$: $a(c) = \frac{|c|}{2}$ along the $x$-axis and $b(c) = |c|$ along the $y$-axis (so at any nonzero height $c$, the $y$-semiaxis is twice the $x$-semiaxis: $b(c) = 2a(c)$).
 - **Vertical cross-section $x = 0$ (in the $yz$-plane):** $y^2 = z^2 \implies z = \pm y$ — two intersecting lines with slopes $\pm 1$.
 - **Vertical cross-section $y = 0$ (in the $xz$-plane):** $4x^2 = z^2 \implies z = \pm 2x$ — two steeper intersecting lines with slopes $\pm 2$.
-- **Identification and sketch:** Based on the linearly expanding elliptical cross-sections and straight-line generators through the origin, the surface is an **elliptic double cone** with apex at $(0, 0, 0)$, opening along the $z$-axis and stretched twice as much in the $y$-direction as in the $x$-direction.
+- **Identification and sketch:** Based on the linearly expanding elliptical cross-sections and straight-line generators through the origin, the surface is an **elliptic double cone** with apex at $(0, 0, 0)$, opening along the $z$-axis and stretched twice as much in the $y$-direction as in the $x$-direction ($b(c) = 2a(c)$).
 
-> Sketch — Elliptic Double Cone $4x^2 + y^2 = z^2$ (elliptical slices, $b(c) = 2a(c)$):
-> ```
->              z
->        .-----^-----.   <-- ellipse slice: a = |c|/2, b = |c|
->         \    |    /
->          \   |   /
->   --------+--O--+----- y  (wider along y, narrower along x)
->          /   |   \
->         /    |    \
->        '-----v-----'
-> ```
+                 z
+           .-----^-----.   <-- elliptical slice at z = c: b = |c| = 2a (a = |c|/2)
+            \    |    /
+             \   |   /
+    ----------+--O--+----- y  (wider along y, narrower along x)
+             /   |   \
+            /    |    \
+           '-----v-----'
 
 ### Final Result
 

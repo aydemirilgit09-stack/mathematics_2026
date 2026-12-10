@@ -38,19 +38,19 @@ y = \pm \frac{3}{4}x\sqrt{1 - \frac{16}{x^2}}
 $$
 
 - As $|x| \to \infty$, the term $\frac{16}{x^2} \to 0$, so $\sqrt{1 - \frac{16}{x^2}} \to 1$.
-- Hence, far from the origin, the two branches (opening left for $x \le -4$ and right for $x \ge 4$) get arbitrarily close to the straight lines $y = \frac{3}{4}x$ and $y = -\frac{3}{4}x$ without ever touching them.
+- Hence, far from the origin, the two curved branches (bounded by $x \le -4$ and $x \ge 4$, with vertices at $(-4,0)$ and $(4,0)$) bend outward and get arbitrarily close to the straight asymptote lines $y = \frac{3}{4}x$ and $y = -\frac{3}{4}x$ without ever touching them.
 
-> Sketch — Hyperbola $\frac{x^2}{16} - \frac{y^2}{9} = 1$ (vertices $(\pm 4,0)$, asymptotes $y = \pm \frac{3}{4}x$):
-> ```
->          y
->       \  |  /   y = (3/4)x
->        \ | /
->      .  \|/  .
->   ---+---O---+---x
->      '  /|\  '  (-4,0) and (4,0)
->        / | \
->       /  |  \   y = -(3/4)x
-> ```
+                 y
+          \      |      /   y = (3/4)x
+           \     |     /
+         `. \    |    / .'
+           ) \   |   / (
+    ------+---+--O--+---+------ x
+        (-4,0)  (0,0)  (4,0)
+           ) /   |   \ (
+         .' /    |    \ `.
+           /     |     \
+          /      |      \   y = -(3/4)x
 
 ### Final Result
 

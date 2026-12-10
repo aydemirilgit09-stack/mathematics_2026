@@ -35,20 +35,19 @@ $$
 
 ### 3. Sketch
 
-The curve is an open U-shaped parabola starting at the vertex $(0, 0)$, symmetric across the $x$-axis, and opening rightward through $(3, 6)$ and $(3, -6)$ with focus at $(3, 0)$ and directrix $x = -3$.
+The curve is an open U-shaped parabola with vertex directly at the origin $(0, 0)$, symmetric across the $x$-axis ($y = 0$), touching the $x$-axis only at $(0, 0)$, and opening rightward through $(3, 6)$ and $(3, -6)$.
 
-> Sketch — Parabola $y^2 = 12x$ (vertex $(0,0)$, passing through $(3, \pm 6)$):
-> ```
->          y
->        6 +            .-' (3,6)
->          |         .-'
->          |      .-'
->   -------+----.'------------x
->       (0,0) .'    (3,0)
->          |  `-.
->          |     `-.
->       -6 +        `-. (3,-6)
-> ```
+            y
+            |            .-' (3,6)
+            |         .-'
+            |      .-'
+            |   .-'
+    --------+--O---------------- x
+            | (0,0)   (3,0)
+            |   `-.
+            |      `-.
+            |         `-.
+            |            `-. (3,-6)
 
 ### Final Result
 

@@ -35,20 +35,19 @@ $$
 ### 3. Direction of Stretching and Sketch
 
 - The ellipse is **more stretched along the $x$-axis** because the denominator under $x^2$ is larger than the denominator under $y^2$ ($25 > 9$, so $a = 5 > b = 3$).
-- Geometrically, it is a smooth closed oval centered at $(0, 0)$, symmetric about both coordinate axes, extending from $-5$ to $5$ horizontally and from $-3$ to $3$ vertically.
+- Geometrically, it is a smooth closed oval centered at the origin $(0, 0)$, symmetric about both coordinate axes, extending horizontally between $(-5, 0)$ and $(5, 0)$ and vertically between $(0, -3)$ and $(0, 3)$.
 
-> Sketch — Ellipse $\frac{x^2}{25} + \frac{y^2}{9} = 1$ ($a = 5$, $b = 3$):
-> ```
->          y
->          |      _.-----._
->      (0,3)    .'         `.
->          |   /             \
->   -------+--+---------------+--x
->       (-5,0)|     (0,0)     |(5,0)
->          |   \             /
->     (0,-3)    `._       _.'
->          |       `-----'
-> ```
+                    y
+                    | (0,3)
+              _.---------._
+            .'      |      `.
+           /        |        \
+    ------+---------+---------+------ x
+       (-5,0)     (0,0)     (5,0)
+           \        |        /
+            `._     |     _.'
+               `---------'(0,-3)
+                    |
 
 ### Final Result
 
